@@ -29,3 +29,7 @@ Rank 6 of eight for expected research value within the current budget. Public sc
 The scheduler reported a single six-hour step. Local staging used a private tmpfs directory, an existing Torch 2.4.0 CUDA 12.4 environment and a two-thread default. Allow space for both scratch and resident memory on tmpfs. The first Torch import needed torchgen and functorch added to staging. Keep those with the interpreter. Revalidate CUDA visibility and current storage for each run.
 
 For optional aggregate logging, use a staged wandb 0.26 environment and run `python scripts/offline_metrics.py results/FILE.json` against a reviewed JSON file. Keep WANDB_DIR, WANDB_DATA_DIR, WANDB_CONFIG_DIR and WANDB_CACHE_DIR local. The exporter reads completed measurements and records numeric fields offline. Keep the tracking store private.
+
+## Run groups and transfer across base models
+
+This local study ran in an existing Slurm step with one CPU worker in each of two repositories. Both wrappers capped thread pools at two. The staged CPython 3.14 interpreter used the system standard library and local tmpfs for requests, logs, results and caches. No CUDA context was needed. Use the existing scripts/allocated.sh wrapper with the study command, check its job log, then copy only the verified aggregates and logs through one owner.

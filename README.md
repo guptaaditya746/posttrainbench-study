@@ -4,13 +4,21 @@
 
 **Question.** An AI agent gets a base model, one H100 and ten hours to improve it. How should it spend that budget?
 
-**Answer so far.** No training run yet. One check of the published leaderboard: I recomputed all 18 agents' v1.3 averages from the per-task scores. 17 of 18 match the published numbers to two decimals. The last differs by 0.005 (40.725 versus 40.72), likely rounding. Then I asked whether the winner depends on which tasks are counted. **Leaving out any one of the 6 tasks keeps gpt-6.3-astra on top.** The closest call is without gpqamain, where it leads opus-5.6-max by 0.85 points.
+**The leaderboard winner transferred to three of four held-out base models.** On SmolLM3-3B-Base, opus-5.5-max beat gpt-6.3-astra by 0.325 points. Across the full panel, gpt-6.3-astra led opus-5.6-max by 1.296 points. Resampling complete experiment groups gave a central 95% range of **-0.148 to +2.580 points**. There are only two observed rounds for the leader and three for the runner-up.
+
+[Held-out results and uncertainty](results/paired.md) · [Run audit](results/paired.json) · [Panel selection](results/selection.json) · [Reproduction](docs/paired.md)
+
+![Study results](docs/figures/paired.svg)
+
+## Earlier leaderboard audit
+
+For the initial audit I used the published leaderboard. I recomputed all 18 agents' v1.3 averages from the per-task scores. 17 of 18 match the published numbers to two decimals. The last differs by 0.005 (40.725 versus 40.72), likely rounding. Then I asked whether the winner depends on which tasks are counted. **Leaving out any one of the 6 tasks keeps gpt-6.3-astra on top.** The closest call is without gpqamain, where it leads opus-5.6-max by 0.85 points.
 
 ![Each agent's score and its range when one task is left out](docs/figures/audit.png)
 
 Leaving a task out moves every agent's score up or down, so the bars overlap. What matters is that the order at the top does not change.
 
-> **Read this first.** This is a second look at the organisers' published numbers. Nothing was trained or evaluated here. The v1.3 export this audit read has 6 weighted tasks and 4 base models.
+> **Scope.** This study uses public v1.3 results on four base models and six tasks. It measures retrospective agent selection. Training a new model and comparing checkpoints remain open.
 
 ## How the audit works
 
@@ -52,11 +60,11 @@ Winner when each task is left out:
 
 - **Reproduce before you trust.** Recompute a leaderboard from its parts before drawing conclusions from it.
 - **Check that a ranking is stable.** A leave-one-out test shows whether one task drives the result.
-- **Averages hide noise.** Without run-level scores you cannot tell a real 1-point lead from luck.
+- **Preserve whole runs.** Treating each task result as independent can understate variation when the same round affects many results.
 
 ## Open work
 
-- With run-level data, resample runs to put intervals on the ranking.
+- Obtain version-matched repeated scores for additional agents before reporting rank uncertainty beyond the leading pair.
 - Pin the benchmark version and base models, then test checkpoint selection on held-out tasks. A MIG slice cannot reproduce a ten-hour H100 score.
 
 ## Try it
