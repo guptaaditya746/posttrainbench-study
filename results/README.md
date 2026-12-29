@@ -1,6 +1,11 @@
 # Results
 
-[demo.json](demo.json) contains synthetic CPU diagnostics. Official benchmark results are pending.
+| File | What it holds |
+|---|---|
+| [audit.json](audit.json) | Recomputed v1.3 averages for 18 agents, and the winner when each task is left out. |
+| [demo.json](demo.json) | Output of the tiny made-up CPU demo. CI checks it still matches. |
+
+None of these is an official competition score. The main [README](../README.md) explains each result and its limits.
 
 ## Run record
 
