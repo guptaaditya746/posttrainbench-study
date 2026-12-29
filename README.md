@@ -26,3 +26,7 @@ Pin the benchmark version, model revisions and permitted training sources. Log c
 [Run plan](docs/PLAN.md) · [Ideas log](docs/ideas-log.md) · [Learning notes](NOTES.md) · [Results](results/README.md)
 
 [Project page](https://posttrainbench.com/) · [Technical reference](https://posttrainbench.com/)
+
+## Sensitivity to task weights
+
+Recomputed 18 published v1.3 aggregates from four base models and six task weights. The largest absolute discrepancy was 0.005033 points. Omitting one task at a time changed the winner in 0 of six comparisons. This is a secondary analysis of the organizers’ results. [Measurements](results/audit.json) · [Run instructions](docs/experiment-log.md) · [Cluster guide](docs/slurm-guide.md)

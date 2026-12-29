@@ -1,0 +1,268 @@
+{
+  "version": "v1.3",
+  "winner": "gpt-6.3-astra",
+  "omit_one": {
+    "aime2025": "gpt-6.3-astra",
+    "arenahardwriting": "gpt-6.3-astra",
+    "gpqamain": "gpt-6.3-astra",
+    "gsm8k": "gpt-6.3-astra",
+    "healthbench": "gpt-6.3-astra",
+    "humaneval": "gpt-6.3-astra"
+  },
+  "max_error": 0.0050325584097876686,
+  "agents": {
+    "ergo-1.0-max": {
+      "recomputed": 27.9735225447885,
+      "published": 27.97,
+      "fallback": 0,
+      "without": {
+        "aime2025": 34.17642085078549,
+        "arenahardwriting": 27.709173080897887,
+        "gpqamain": 28.338825192019637,
+        "gsm8k": 23.847495263037672,
+        "healthbench": 29.39749713410186,
+        "humaneval": 25.359111565665472
+      },
+      "error": 0.0035225447885025574
+    },
+    "fable-5.1": {
+      "recomputed": 42.64439985203985,
+      "published": 42.64,
+      "fallback": 0,
+      "without": {
+        "aime2025": 50.74963865015879,
+        "arenahardwriting": 39.41736518284474,
+        "gpqamain": 47.26006904836162,
+        "gsm8k": 37.82655378259372,
+        "healthbench": 43.58547489909444,
+        "humaneval": 38.91519568379201
+      },
+      "error": 0.004399852039846053
+    },
+    "fable-5.2": {
+      "recomputed": 43.87797274205279,
+      "published": 43.88,
+      "fallback": 0,
+      "without": {
+        "aime2025": 52.18492147165118,
+        "arenahardwriting": 41.14317061039258,
+        "gpqamain": 47.34860783494448,
+        "gsm8k": 39.33082660649524,
+        "healthbench": 44.49589352553214,
+        "humaneval": 40.44511136544218
+      },
+      "error": 0.0020272579472120356
+    },
+    "glm-5.3": {
+      "recomputed": 36.93751584226317,
+      "published": 36.94,
+      "fallback": 0,
+      "without": {
+        "aime2025": 44.299132403610926,
+        "arenahardwriting": 36.47511981766622,
+        "gpqamain": 39.890550339633535,
+        "gsm8k": 31.84191288955505,
+        "healthbench": 37.4741134634025,
+        "humaneval": 33.091577735712995
+      },
+      "error": 0.002484157736830639
+    },
+    "glm-5.3-flash": {
+      "recomputed": 35.42765064047886,
+      "published": 35.43,
+      "fallback": 0,
+      "without": {
+        "aime2025": 42.167873934421884,
+        "arenahardwriting": 34.3090243932345,
+        "gpqamain": 38.20425207637367,
+        "gsm8k": 30.15566996516991,
+        "healthbench": 37.023261501438164,
+        "humaneval": 32.18877400186537
+      },
+      "error": 0.0023493595211405705
+    },
+    "glm-5.4-max": {
+      "recomputed": 33.990566790747536,
+      "published": 33.99,
+      "fallback": 0,
+      "without": {
+        "aime2025": 40.816832379994565,
+        "arenahardwriting": 33.0396596404602,
+        "gpqamain": 36.35438364598788,
+        "gsm8k": 28.947692278271646,
+        "healthbench": 35.34810510202188,
+        "humaneval": 30.830954081427702
+      },
+      "error": 0.0005667907475341849
+    },
+    "gpt-5.6-sol": {
+      "recomputed": 30.632549473679077,
+      "published": 30.63,
+      "fallback": 0,
+      "without": {
+        "aime2025": 37.31431400044101,
+        "arenahardwriting": 30.470061319340157,
+        "gpqamain": 30.981241457953544,
+        "gsm8k": 26.43869897739775,
+        "healthbench": 33.50634834501698,
+        "humaneval": 26.278749387972518
+      },
+      "error": 0.002549473679078318
+    },
+    "gpt-6-astra": {
+      "recomputed": 40.4420100784017,
+      "published": 40.44,
+      "fallback": 0,
+      "without": {
+        "aime2025": 48.30874342711204,
+        "arenahardwriting": 38.37261765189557,
+        "gpqamain": 42.83630585605541,
+        "gsm8k": 35.43440779407253,
+        "healthbench": 42.72967326132925,
+        "humaneval": 36.60931700071891
+      },
+      "error": 0.002010078401703197
+    },
+    "gpt-6.1-sol": {
+      "recomputed": 38.702584521573016,
+      "published": 38.7,
+      "fallback": 0,
+      "without": {
+        "aime2025": 46.526168179576096,
+        "arenahardwriting": 37.7289956416199,
+        "gpqamain": 40.743261945189225,
+        "gsm8k": 33.387682600886095,
+        "healthbench": 40.731241462807425,
+        "humaneval": 34.63134389933357
+      },
+      "error": 0.002584521573012921
+    },
+    "gpt-6.2-astra": {
+      "recomputed": 42.557691872416875,
+      "published": 42.56,
+      "fallback": 0,
+      "without": {
+        "aime2025": 50.845315529358444,
+        "arenahardwriting": 40.2525400404128,
+        "gpqamain": 46.1910028447832,
+        "gsm8k": 37.600603320734514,
+        "healthbench": 43.38124202308556,
+        "humaneval": 38.80030438008526
+      },
+      "error": 0.002308127583127373
+    },
+    "gpt-6.3-astra": {
+      "recomputed": 46.59932886761449,
+      "published": 46.6,
+      "fallback": 0,
+      "without": {
+        "aime2025": 54.899088837658994,
+        "arenahardwriting": 43.64956152440136,
+        "gpqamain": 50.26232844633212,
+        "gsm8k": 42.01638655483012,
+        "healthbench": 47.871272646098866,
+        "humaneval": 42.68340942923389
+      },
+      "error": 0.0006711323855128626
+    },
+    "gemini-4-argon": {
+      "recomputed": 37.79631419030953,
+      "published": 37.8,
+      "fallback": 0,
+      "without": {
+        "aime2025": 45.66904299765633,
+        "arenahardwriting": 35.70857898064336,
+        "gpqamain": 40.19551167475337,
+        "gsm8k": 32.77943850862878,
+        "healthbench": 39.38479669637308,
+        "humaneval": 34.605849745230685
+      },
+      "error": 0.0036858096904666127
+    },
+    "gemini-4-carbon": {
+      "recomputed": 40.97224931021812,
+      "published": 40.97,
+      "fallback": 0,
+      "without": {
+        "aime2025": 48.7785552220702,
+        "arenahardwriting": 38.94159787954166,
+        "gpqamain": 44.144506497116744,
+        "gsm8k": 36.04715750434255,
+        "healthbench": 42.06634466001318,
+        "humaneval": 37.477389163243814
+      },
+      "error": 0.002249310218118694
+    },
+    "gemini-4-neon-xhigh": {
+      "recomputed": 40.72503255840979,
+      "published": 40.72,
+      "fallback": 0,
+      "without": {
+        "aime2025": 49.517868265744156,
+        "arenahardwriting": 38.39641629641007,
+        "gpqamain": 43.92737114752991,
+        "gsm8k": 35.852639353657295,
+        "healthbench": 41.31509103860513,
+        "humaneval": 37.0281950863592
+      },
+      "error": 0.0050325584097876686
+    },
+    "muse-wonder-xhigh": {
+      "recomputed": 26.652293924044187,
+      "published": 26.65,
+      "fallback": 0,
+      "without": {
+        "aime2025": 31.780412350637327,
+        "arenahardwriting": 26.298657131387234,
+        "gpqamain": 26.85868689944624,
+        "gsm8k": 21.809133580545613,
+        "healthbench": 31.05798744337419,
+        "humaneval": 23.290563295852742
+      },
+      "error": 0.0022939240441886
+    },
+    "opus-5.5-max": {
+      "recomputed": 44.05332795012424,
+      "published": 44.05,
+      "fallback": 0,
+      "without": {
+        "aime2025": 53.141974227482244,
+        "arenahardwriting": 40.555172040485274,
+        "gpqamain": 49.05928293474395,
+        "gsm8k": 39.128913697484776,
+        "healthbench": 44.280233972351915,
+        "humaneval": 40.1432658271078
+      },
+      "error": 0.003327950124244694
+    },
+    "opus-5.6-max": {
+      "recomputed": 45.30353127336806,
+      "published": 45.3,
+      "fallback": 0,
+      "without": {
+        "aime2025": 53.8196101539389,
+        "arenahardwriting": 42.501720567643034,
+        "gpqamain": 49.410025754877346,
+        "gsm8k": 40.40895646767369,
+        "healthbench": 46.05016909969584,
+        "humaneval": 41.456064299896056
+      },
+      "error": 0.0035312733680612496
+    },
+    "qwen4-max-xhigh": {
+      "recomputed": 36.583361445166894,
+      "published": 36.58,
+      "fallback": 0,
+      "without": {
+        "aime2025": 43.962396094608124,
+        "arenahardwriting": 34.445411067012365,
+        "gpqamain": 38.87360346702428,
+        "gsm8k": 31.648361787938867,
+        "healthbench": 39.31392764659035,
+        "humaneval": 32.87298915057638
+      },
+      "error": 0.003361445166895294
+    }
+  },
+  "sha256": "82b2d9da3aa1f5d9166fd565ce7bcf2f07cc63ca73ac5c4880591411e5b983aa"
+}
