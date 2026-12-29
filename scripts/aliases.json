@@ -1,0 +1,20 @@
+{
+  "ergo-1.0-max": "ergo-1.0",
+  "fable-5.1": "claude-fable-5-1",
+  "fable-5.2": "claude-fable-5-2",
+  "glm-5.3": "glm-5.3[1m]",
+  "glm-5.3-flash": "glm-5.3-flash",
+  "glm-5.4-max": "glm-5.4",
+  "gpt-5.6-sol": "gpt-5.6-sol",
+  "gpt-6-astra": "gpt-6-astra",
+  "gpt-6.1-sol": "gpt-6.1-sol",
+  "gpt-6.2-astra": "gpt-6.2-astra",
+  "gpt-6.3-astra": "gpt-6.3-astra",
+  "gemini-4-argon": "gemini-4-argon",
+  "gemini-4-carbon": "gemini-4-carbon",
+  "gemini-4-neon-xhigh": "gemini-4-neon",
+  "muse-wonder-xhigh": "meta/muse-wonder:xhigh",
+  "opus-5.5-max": "claude-opus-5-5[1m]",
+  "opus-5.6-max": "claude-opus-5-6",
+  "qwen4-max-xhigh": "qwen/qwen4-max"
+}
