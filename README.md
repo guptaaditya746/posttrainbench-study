@@ -1,5 +1,7 @@
 # PostTrainBench Study
 
+[Research guide](research/README.md) · [Paper draft](research/manuscript.md) · [Remote runs](research/REMOTE.md)
+
 **How should an agent spend a fixed post-training budget?**
 
 The benchmark gives agents a ten-hour limit on an H100 and evaluates four base models across seven weighted benchmarks. The demo selects a checkpoint from synthetic development scores under a time cap.

@@ -1,0 +1,15 @@
+{
+  "project": "posttrainbench-study",
+  "title": "Adaptive post-training",
+  "parameter": "pilot fraction",
+  "grid": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "metric": "weighted benchmark score",
+  "direction": "max",
+  "group": "base model",
+  "baseline": "fixed supervised schedule",
+  "candidate": "pilot-based training allocation"
+}
