@@ -1,0 +1,10 @@
+{
+  "scores": {
+    "url": "https://posttrainbench.com/scores-v1.3.js",
+    "sha256": "82b2d9da3aa1f5d9166fd565ce7bcf2f07cc63ca73ac5c4880591411e5b983aa"
+  },
+  "index": {
+    "url": "https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories/resolve/main/viewer_data/index.json",
+    "sha256": "fd2d7fce1bcd1a886fa897ff7f01272be543364c84d11264aa558b1191265de9"
+  }
+}
