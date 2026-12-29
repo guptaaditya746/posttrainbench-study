@@ -17,3 +17,7 @@ One copier should publish consolidated progress every 30 seconds and at exit usi
 ## Stop
 
 On EXIT, INT or TERM stop dispatch, save completed work, terminate the owned worker tree, wait briefly, kill only surviving owned workers and reap children. Cancel only a step created by this run. Check step accounting, worker exit, GPU memory release and durable copies before removing private scratch. Preserve the enclosing interactive job. Commit only reviewed source and aggregates.
+
+## Local entry point
+
+From a private node-local checkout inside a dedicated existing Slurm step with at least two CPUs, set LOCAL_PYTHON to the absolute staged interpreter path. Start with `bash scripts/allocated.sh scripts/demo.py`. Supply the study script and its arguments in the same position for a measured run. Inspect runs/jobs.jsonl and the named log. The wrapper uses GNU timeout to contain a foreground process group. Checkpoint support depends on the selected script. The operator owns the single verified copier described above.
