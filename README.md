@@ -1,5 +1,7 @@
 # PostTrainBench study
 
+**Interview prep:** [60-second pitch, questions, bugs to find and CV bullets](docs/interview.md)
+
 [Research guide](research/README.md) · [Paper draft](research/manuscript.md) · [Remote runs](research/REMOTE.md)
 
 **Question.** An AI agent gets a base model, one H100 and ten hours to improve it. How should it spend that budget?
