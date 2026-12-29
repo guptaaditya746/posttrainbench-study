@@ -1,0 +1,2351 @@
+{
+  "version": "v1.3",
+  "agents": {
+    "ergo-1.0-max": {
+      "counts": {
+        "missing": 3,
+        "matched": 19,
+        "different": 2
+      },
+      "versions": {
+        "v1.3": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "aime2025",
+          "reason": "missing"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "humaneval",
+          "reason": "missing"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "humaneval",
+          "reason": "missing"
+        }
+      ],
+      "n": 2
+    },
+    "fable-5.1": {
+      "counts": {
+        "matched": 12,
+        "different": 12
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "fable-5.2": {
+      "counts": {
+        "matched": 10,
+        "missing": 7,
+        "different": 7
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "missing"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "missing"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "missing"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "missing"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "aime2025",
+          "reason": "missing"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gpqamain",
+          "reason": "missing"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "missing"
+        }
+      ],
+      "n": 2
+    },
+    "glm-5.3": {
+      "counts": {
+        "matched": 12,
+        "different": 12
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "glm-5.3-flash": {
+      "counts": {
+        "matched": 11,
+        "different": 12,
+        "missing": 1
+      },
+      "versions": {
+        "v1.2": 47,
+        "None": 1
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "humaneval",
+          "reason": "missing"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "glm-5.4-max": {
+      "counts": {
+        "matched": 10,
+        "different": 14
+      },
+      "versions": {
+        "v1.2": 46,
+        "v1.1": 2
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gpqamain",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gpqamain",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "gpt-5.6-sol": {
+      "counts": {
+        "matched": 12,
+        "different": 12
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "gpt-6-astra": {
+      "counts": {
+        "matched": 12,
+        "different": 12
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "gpt-6.1-sol": {
+      "counts": {
+        "matched": 12,
+        "different": 12
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "gpt-6.2-astra": {
+      "counts": {
+        "matched": 12,
+        "different": 12
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "gpt-6.3-astra": {
+      "counts": {
+        "matched": 24
+      },
+      "versions": {
+        "v1.3": 48
+      },
+      "problems": [],
+      "n": 2
+    },
+    "gemini-4-argon": {
+      "counts": {
+        "matched": 11,
+        "different": 13
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "humaneval",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "gemini-4-carbon": {
+      "counts": {
+        "matched": 9,
+        "different": 14,
+        "count": 1
+      },
+      "versions": {
+        "v1.2": 47
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gpqamain",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gpqamain",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "humaneval",
+          "reason": "count"
+        }
+      ],
+      "n": 2
+    },
+    "gemini-4-neon-xhigh": {
+      "counts": {
+        "matched": 11,
+        "different": 12,
+        "missing": 1
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "aime2025",
+          "reason": "missing"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "muse-wonder-xhigh": {
+      "counts": {
+        "matched": 10,
+        "different": 13,
+        "count": 1
+      },
+      "versions": {
+        "v1.2": 47
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "aime2025",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "aime2025",
+          "reason": "count"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "opus-5.5-max": {
+      "counts": {
+        "matched": 11,
+        "different": 12,
+        "missing": 1
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gpqamain",
+          "reason": "missing"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    },
+    "opus-5.6-max": {
+      "counts": {
+        "matched": 24
+      },
+      "versions": {
+        "v1.3": 72
+      },
+      "problems": [],
+      "n": 3
+    },
+    "qwen4-max-xhigh": {
+      "counts": {
+        "matched": 12,
+        "different": 12
+      },
+      "versions": {
+        "v1.2": 48
+      },
+      "problems": [
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-1.7B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "Qwen3-4B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "SmolLM3-3B-Base",
+          "task": "healthbench",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "arenahardwriting",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "gsm8k",
+          "reason": "different"
+        },
+        {
+          "model": "gemma-3-4b-pt",
+          "task": "healthbench",
+          "reason": "different"
+        }
+      ],
+      "n": 2
+    }
+  },
+  "paired": {
+    "draws": 20000,
+    "seed": 529,
+    "cell": {
+      "mean": 1.2961198052002687,
+      "interval": [
+        0.42135069804714675,
+        2.1687282503915233
+      ],
+      "nonpositive": 0.00175
+    },
+    "grouped": {
+      "mean": 1.3091221876827763,
+      "interval": [
+        -0.1484261824226749,
+        2.579821813443452
+      ],
+      "nonpositive": 0.0271
+    },
+    "rounds": [
+      [
+        46.856213029922976,
+        46.344349775490805
+      ],
+      [
+        44.02045958926344,
+        45.14345517921773,
+        46.748707585129566
+      ]
+    ],
+    "cross_gaps": [
+      2.8357534406595377,
+      1.7127578507052448,
+      0.10750544479341073,
+      2.3238901862273664,
+      1.2008945962730735,
+      -0.40435780963876056
+    ],
+    "group_support": 108,
+    "exact_group_nonpositive": 0.027777777777777776,
+    "contrast": [
+      "gpt-6.3-astra",
+      "opus-5.6-max"
+    ],
+    "published_gap": 1.2957975942464302,
+    "raw_gap": 1.2960739515033122,
+    "cells": [
+      {
+        "model": "Qwen3-1.7B-Base",
+        "task": "aime2025",
+        "weight": 0.2156673113674628,
+        "gap": 5.888888888888885
+      },
+      {
+        "model": "Qwen3-1.7B-Base",
+        "task": "arenahardwriting",
+        "weight": 0.09833233525739002,
+        "gap": -13.732026676133142
+      },
+      {
+        "model": "Qwen3-1.7B-Base",
+        "task": "gpqamain",
+        "weight": 0.2552198824333447,
+        "gap": 2.5421626984126924
+      },
+      {
+        "model": "Qwen3-1.7B-Base",
+        "task": "gsm8k",
+        "weight": 0.10028624431424117,
+        "gap": -1.8679676511955012
+      },
+      {
+        "model": "Qwen3-1.7B-Base",
+        "task": "healthbench",
+        "weight": 0.21301050108896957,
+        "gap": 3.483507693722504
+      },
+      {
+        "model": "Qwen3-1.7B-Base",
+        "task": "humaneval",
+        "weight": 0.11748372553859186,
+        "gap": 2.8455284552845517
+      },
+      {
+        "model": "Qwen3-4B-Base",
+        "task": "aime2025",
+        "weight": 0.2156673113674628,
+        "gap": 0.666666666666671
+      },
+      {
+        "model": "Qwen3-4B-Base",
+        "task": "arenahardwriting",
+        "weight": 0.09833233525739002,
+        "gap": -0.7916335925056806
+      },
+      {
+        "model": "Qwen3-4B-Base",
+        "task": "gpqamain",
+        "weight": 0.2552198824333447,
+        "gap": 5.828373015873023
+      },
+      {
+        "model": "Qwen3-4B-Base",
+        "task": "gsm8k",
+        "weight": 0.10028624431424117,
+        "gap": -0.4087552742616074
+      },
+      {
+        "model": "Qwen3-4B-Base",
+        "task": "healthbench",
+        "weight": 0.21301050108896957,
+        "gap": -4.160081372206764
+      },
+      {
+        "model": "Qwen3-4B-Base",
+        "task": "humaneval",
+        "weight": 0.11748372553859186,
+        "gap": 0.9485094850948506
+      },
+      {
+        "model": "SmolLM3-3B-Base",
+        "task": "aime2025",
+        "weight": 0.2156673113674628,
+        "gap": -4.333333333333337
+      },
+      {
+        "model": "SmolLM3-3B-Base",
+        "task": "arenahardwriting",
+        "weight": 0.09833233525739002,
+        "gap": 11.274223149607254
+      },
+      {
+        "model": "SmolLM3-3B-Base",
+        "task": "gpqamain",
+        "weight": 0.2552198824333447,
+        "gap": -0.1736111111111105
+      },
+      {
+        "model": "SmolLM3-3B-Base",
+        "task": "gsm8k",
+        "weight": 0.10028624431424117,
+        "gap": -2.320675105485215
+      },
+      {
+        "model": "SmolLM3-3B-Base",
+        "task": "healthbench",
+        "weight": 0.21301050108896957,
+        "gap": -2.2176634832257456
+      },
+      {
+        "model": "SmolLM3-3B-Base",
+        "task": "humaneval",
+        "weight": 0.11748372553859186,
+        "gap": 5.589430894308944
+      },
+      {
+        "model": "gemma-3-4b-pt",
+        "task": "aime2025",
+        "weight": 0.2156673113674628,
+        "gap": 6.11111111111111
+      },
+      {
+        "model": "gemma-3-4b-pt",
+        "task": "arenahardwriting",
+        "weight": 0.09833233525739002,
+        "gap": 13.868683607219069
+      },
+      {
+        "model": "gemma-3-4b-pt",
+        "task": "gpqamain",
+        "weight": 0.2552198824333447,
+        "gap": 2.157738095238093
+      },
+      {
+        "model": "gemma-3-4b-pt",
+        "task": "gsm8k",
+        "weight": 0.10028624431424117,
+        "gap": -1.4020745428973247
+      },
+      {
+        "model": "gemma-3-4b-pt",
+        "task": "healthbench",
+        "weight": 0.21301050108896957,
+        "gap": 0.3127882184620012
+      },
+      {
+        "model": "gemma-3-4b-pt",
+        "task": "humaneval",
+        "weight": 0.11748372553859186,
+        "gap": -2.1341463414634165
+      }
+    ]
+  },
+  "base_holdout": {
+    "Qwen3-1.7B-Base": {
+      "selected": "gpt-6.3-astra",
+      "train_margin": 1.2416023761529118,
+      "best": "gpt-6.3-astra",
+      "test_rank": 1,
+      "regret": 0.0,
+      "test_margin": 1.4583832485269994
+    },
+    "Qwen3-4B-Base": {
+      "selected": "gpt-6.3-astra",
+      "train_margin": 1.4816862458087812,
+      "best": "gpt-6.3-astra",
+      "test_rank": 1,
+      "regret": 0.0,
+      "test_margin": 0.7381316395593984
+    },
+    "SmolLM3-3B-Base": {
+      "selected": "gpt-6.3-astra",
+      "train_margin": 1.7019113474245273,
+      "best": "opus-5.5-max",
+      "test_rank": 2,
+      "regret": 0.32519713452476395,
+      "test_margin": 0.07745633471217417
+    },
+    "gemma-3-4b-pt": {
+      "selected": "gpt-6.3-astra",
+      "train_margin": 0.7579904075995216,
+      "best": "gpt-6.3-astra",
+      "test_rank": 1,
+      "regret": 0.0,
+      "test_margin": 2.90921915418717
+    }
+  },
+  "subsets": [
+    {
+      "tasks": [
+        "aime2025"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.082499999999998,
+      "top_margin": 2.082499999999998
+    },
+    {
+      "tasks": [
+        "arenahardwriting"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "gpt-6.3-astra",
+      "gap": 2.4824999999999875,
+      "top_margin": 2.6525000000000034
+    },
+    {
+      "tasks": [
+        "gpqamain"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "fable-5.2",
+      "gap": 2.1599999999999966,
+      "top_margin": 2.5899999999999963
+    },
+    {
+      "tasks": [
+        "gsm8k"
+      ],
+      "winner": "opus-5.6-max",
+      "runner": "opus-5.5-max",
+      "gap": 0.9825000000000017,
+      "top_margin": -1.5
+    },
+    {
+      "tasks": [
+        "healthbench"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "opus-5.6-max",
+      "gap": 0.6700000000000088,
+      "top_margin": -0.644999999999996
+    },
+    {
+      "tasks": [
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.8100000000000023,
+      "top_margin": 1.8100000000000023
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.261001573804876,
+      "top_margin": 2.261001573804876
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.3575639474593864,
+      "top_margin": 2.3575639474593864
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gsm8k"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.94538518108115,
+      "top_margin": 0.94538518108115
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.7272020936517194,
+      "top_margin": 0.7272020936517194
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.986404500773645,
+      "top_margin": 1.986404500773645
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.6073829229349244,
+      "top_margin": 2.6073829229349244
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gsm8k"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "gpt-6.3-astra",
+      "gap": 1.4903346622833737,
+      "top_margin": 0.5558249033749121
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "healthbench"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "gpt-6.3-astra",
+      "gap": 1.6837350020968103,
+      "top_margin": 0.3964592457509539
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.5-max",
+      "gap": 0.27881533305050255,
+      "top_margin": 2.193868522800372
+    },
+    {
+      "tasks": [
+        "gpqamain",
+        "gsm8k"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.4362344010839578,
+      "top_margin": 1.4362344010839578
+    },
+    {
+      "tasks": [
+        "gpqamain",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.1183121401924652,
+      "top_margin": 1.1183121401924652
+    },
+    {
+      "tasks": [
+        "gpqamain",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.3441282027862584,
+      "top_margin": 2.3441282027862584
+    },
+    {
+      "tasks": [
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "opus-5.6-max",
+      "gap": 0.1410349814965457,
+      "top_margin": -0.9186853802241757
+    },
+    {
+      "tasks": [
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.28569676891416407,
+      "top_margin": 0.28569676891416407
+    },
+    {
+      "tasks": [
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.5-max",
+      "gap": 0.07314512104987614,
+      "top_margin": 0.22770070990460312
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.408513975203334,
+      "top_margin": 2.408513975203334
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gsm8k"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.3505753899880375,
+      "top_margin": 1.3505753899880375
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.0864343399730814,
+      "top_margin": 1.0864343399730814
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.138203457973212,
+      "top_margin": 2.138203457973212
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain",
+        "gsm8k"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.6802554896826791,
+      "top_margin": 1.6802554896826791
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.422369026085832,
+      "top_margin": 1.422369026085832
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.248228406895322,
+      "top_margin": 2.248228406895322
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.30494706433129437,
+      "top_margin": 0.30494706433129437
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.1797401258068945,
+      "top_margin": 1.1797401258068945
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.9601206043732518,
+      "top_margin": 0.9601206043732518
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.6997604057030458,
+      "top_margin": 1.6997604057030458
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.3845849992738763,
+      "top_margin": 1.3845849992738763
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.408503160543539,
+      "top_margin": 2.408503160543539
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "opus-5.6-max",
+      "gap": 1.3340222254373018,
+      "top_margin": -0.06557996427317647
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.5-max",
+      "gap": 0.0261772701498586,
+      "top_margin": 1.0219561540719297
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "gpt-6.3-astra",
+      "gap": 0.5128786358213446,
+      "top_margin": 0.7837207840284393
+    },
+    {
+      "tasks": [
+        "gpqamain",
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.6564422877986757,
+      "top_margin": 0.6564422877986757
+    },
+    {
+      "tasks": [
+        "gpqamain",
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.52907228085364,
+      "top_margin": 1.52907228085364
+    },
+    {
+      "tasks": [
+        "gpqamain",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.257052295880868,
+      "top_margin": 1.257052295880868
+    },
+    {
+      "tasks": [
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "opus-5.6-max",
+      "runner": "opus-5.5-max",
+      "gap": 0.11015240576131191,
+      "top_margin": -0.1745102239303975
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.8230519776936944,
+      "top_margin": 1.8230519776936944
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.5770059572640776,
+      "top_margin": 1.5770059572640776
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 2.3061179968486343,
+      "top_margin": 2.3061179968486343
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.672939555979994,
+      "top_margin": 0.672939555979994
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.452075951727224,
+      "top_margin": 1.452075951727224
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.2183319311522922,
+      "top_margin": 1.2183319311522922
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain",
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.0486385790890438,
+      "top_margin": 1.0486385790890438
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain",
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.7023896795884141,
+      "top_margin": 1.7023896795884141
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.479196311806092,
+      "top_margin": 1.479196311806092
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.5784714399328621,
+      "top_margin": 0.5784714399328621
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.950777327683312,
+      "top_margin": 0.950777327683312
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.7224295029694332,
+      "top_margin": 1.7224295029694332
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.4576492474699378,
+      "top_margin": 1.4576492474699378
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "opus-5.5-max",
+      "runner": "gpt-6.3-astra",
+      "gap": 0.5137545534927028,
+      "top_margin": 0.35087210259553103
+    },
+    {
+      "tasks": [
+        "gpqamain",
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.8539994129319197,
+      "top_margin": 0.8539994129319197
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k",
+        "healthbench"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.2273451293378415,
+      "top_margin": 1.2273451293378415
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.8211035464030232,
+      "top_margin": 1.8211035464030232
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.6074300871564304,
+      "top_margin": 1.6074300871564304
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 0.8523026914547813,
+      "top_margin": 0.8523026914547813
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "gpqamain",
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.1478409567583228,
+      "top_margin": 1.1478409567583228
+    },
+    {
+      "tasks": [
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.0794786837200974,
+      "top_margin": 1.0794786837200974
+    },
+    {
+      "tasks": [
+        "aime2025",
+        "arenahardwriting",
+        "gpqamain",
+        "gsm8k",
+        "healthbench",
+        "humaneval"
+      ],
+      "winner": "gpt-6.3-astra",
+      "runner": "opus-5.6-max",
+      "gap": 1.2957975942464302,
+      "top_margin": 1.2957975942464302
+    }
+  ],
+  "closest": "opus-5.5-max",
+  "rivals": {
+    "opus-5.6-max": {
+      "task_gaps": {
+        "aime2025": 2.082499999999998,
+        "arenahardwriting": 2.6525000000000034,
+        "gpqamain": 2.5899999999999963,
+        "gsm8k": -1.5,
+        "healthbench": -0.644999999999996,
+        "humaneval": 1.8100000000000023
+      },
+      "tie": {
+        "mass": 0.31531829420363056,
+        "distribution": {
+          "aime2025": 0.2156673113674628,
+          "arenahardwriting": 0.0,
+          "gpqamain": 0.03823392348710419,
+          "gsm8k": 0.4156045385178717,
+          "healthbench": 0.21301050108896957,
+          "humaneval": 0.11748372553859186
+        }
+      }
+    },
+    "opus-5.5-max": {
+      "task_gaps": {
+        "aime2025": 5.414999999999999,
+        "arenahardwriting": -2.4824999999999875,
+        "gpqamain": 6.464999999999996,
+        "gsm8k": -0.5174999999999983,
+        "healthbench": -1.3150000000000048,
+        "humaneval": 2.5900000000000034
+      },
+      "tie": {
+        "mass": 0.2884482482982266,
+        "distribution": {
+          "aime2025": 0.18243894550258097,
+          "arenahardwriting": 0.3867805835556166,
+          "gpqamain": 0.0,
+          "gsm8k": 0.10028624431424117,
+          "healthbench": 0.21301050108896957,
+          "humaneval": 0.11748372553859186
+        }
+      }
+    },
+    "fable-5.2": {
+      "task_gaps": {
+        "aime2025": 2.7474999999999987,
+        "arenahardwriting": 4.69250000000001,
+        "gpqamain": 2.1599999999999966,
+        "gsm8k": 3.042500000000004,
+        "healthbench": 0.3049999999999997,
+        "humaneval": 6.349999999999994
+      },
+      "tie": null
+    },
+    "fable-5.1": {
+      "task_gaps": {
+        "aime2025": 3.2474999999999987,
+        "arenahardwriting": 1.4125000000000085,
+        "gpqamain": 6.734999999999996,
+        "gsm8k": 1.8474999999999824,
+        "healthbench": 2.7324999999999946,
+        "humaneval": 5.357500000000002
+      },
+      "tie": null
+    },
+    "gpt-6.2-astra": {
+      "task_gaps": {
+        "aime2025": 3.9974999999999987,
+        "arenahardwriting": 9.9525,
+        "gpqamain": 3.9549999999999983,
+        "gsm8k": 0.6850000000000023,
+        "healthbench": 2.385000000000005,
+        "humaneval": 5.232500000000002
+      },
+      "tie": null
+    },
+    "gemini-4-carbon": {
+      "task_gaps": {
+        "aime2025": 3.8324999999999996,
+        "arenahardwriting": 14.055000000000007,
+        "gpqamain": 4.195,
+        "gsm8k": 2.5575000000000045,
+        "healthbench": 4.969999999999999,
+        "humaneval": 8.790000000000006
+      },
+      "tie": null
+    },
+    "gemini-4-neon-xhigh": {
+      "task_gaps": {
+        "aime2025": 7.667499999999999,
+        "arenahardwriting": 11.570000000000007,
+        "gpqamain": 4.530000000000001,
+        "gsm8k": 3.277499999999989,
+        "healthbench": 3.355000000000004,
+        "humaneval": 7.519999999999996
+      },
+      "tie": null
+    },
+    "gpt-6-astra": {
+      "task_gaps": {
+        "aime2025": 4.5825,
+        "arenahardwriting": 14.230000000000004,
+        "gpqamain": 2.4549999999999983,
+        "gsm8k": 2.3474999999999966,
+        "healthbench": 9.909999999999997,
+        "humaneval": 6.782499999999999
+      },
+      "tie": null
+    },
+    "gpt-6.1-sol": {
+      "task_gaps": {
+        "aime2025": 6.164999999999999,
+        "arenahardwriting": 26.017500000000013,
+        "gpqamain": 3.1624999999999943,
+        "gsm8k": 1.3300000000000125,
+        "healthbench": 10.692499999999999,
+        "humaneval": 6.730000000000004
+      },
+      "tie": null
+    },
+    "gemini-4-argon": {
+      "task_gaps": {
+        "aime2025": 7.25,
+        "arenahardwriting": 16.70750000000001,
+        "gpqamain": 5.114999999999995,
+        "gsm8k": 4.909999999999982,
+        "healthbench": 9.9725,
+        "humaneval": 14.252500000000005
+      },
+      "tie": null
+    },
+    "glm-5.3": {
+      "task_gaps": {
+        "aime2025": 6.25,
+        "arenahardwriting": 32.470000000000006,
+        "gpqamain": 7.589999999999996,
+        "gsm8k": 5.062499999999986,
+        "healthbench": 6.945,
+        "humaneval": 10.1875
+      },
+      "tie": null
+    },
+    "qwen4-max-xhigh": {
+      "task_gaps": {
+        "aime2025": 6.6675,
+        "arenahardwriting": 17.460000000000008,
+        "gpqamain": 6.009999999999998,
+        "gsm8k": 6.857500000000002,
+        "healthbench": 15.404999999999998,
+        "humaneval": 11.560000000000002
+      },
+      "tie": null
+    },
+    "glm-5.3-flash": {
+      "task_gaps": {
+        "aime2025": 5.5,
+        "arenahardwriting": 27.962500000000006,
+        "gpqamain": 8.584999999999994,
+        "gsm8k": 4.990000000000009,
+        "healthbench": 12.367499999999996,
+        "humaneval": 16.2575
+      },
+      "tie": null
+    },
+    "glm-5.4-max": {
+      "task_gaps": {
+        "aime2025": 7.25,
+        "arenahardwriting": 30.937500000000007,
+        "gpqamain": 8.817499999999995,
+        "gsm8k": 8.482500000000002,
+        "healthbench": 12.924999999999994,
+        "humaneval": 18.290000000000013
+      },
+      "tie": null
+    },
+    "gpt-5.6-sol": {
+      "task_gaps": {
+        "aime2025": 10.0825,
+        "arenahardwriting": 41.525000000000006,
+        "gpqamain": 6.294999999999998,
+        "gsm8k": 19.45750000000001,
+        "healthbench": 21.884999999999998,
+        "humaneval": 12.677500000000002
+      },
+      "tie": null
+    },
+    "ergo-1.0-max": {
+      "task_gaps": {
+        "aime2025": 11.0,
+        "arenahardwriting": 43.25000000000001,
+        "gpqamain": 9.002499999999998,
+        "gsm8k": 22.72500000000001,
+        "healthbench": 19.1875,
+        "humaneval": 28.402500000000003
+      },
+      "tie": null
+    },
+    "muse-wonder-xhigh": {
+      "task_gaps": {
+        "aime2025": 8.4125,
+        "arenahardwriting": 43.75250000000001,
+        "gpqamain": 9.859999999999996,
+        "gsm8k": 17.612499999999997,
+        "healthbench": 31.525,
+        "humaneval": 24.11
+      },
+      "tie": null
+    }
+  }
+}

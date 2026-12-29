@@ -1,0 +1,66 @@
+{
+  "nonpositive": 3,
+  "total": 108,
+  "exact": [
+    -0.1484261824226678,
+    2.579821813443459
+  ],
+  "by_size": {
+    "1": {
+      "winners": {
+        "gpt-6.3-astra": 3,
+        "opus-5.5-max": 2,
+        "opus-5.6-max": 1
+      },
+      "count": 6,
+      "min_gap": -1.5
+    },
+    "2": {
+      "winners": {
+        "gpt-6.3-astra": 12,
+        "opus-5.5-max": 3
+      },
+      "count": 15,
+      "min_gap": -0.9186853802241757
+    },
+    "3": {
+      "winners": {
+        "gpt-6.3-astra": 17,
+        "opus-5.5-max": 2,
+        "opus-5.6-max": 1
+      },
+      "count": 20,
+      "min_gap": -0.1745102239303975
+    },
+    "4": {
+      "winners": {
+        "gpt-6.3-astra": 14,
+        "opus-5.5-max": 1
+      },
+      "count": 15,
+      "min_gap": 0.35087210259553103
+    },
+    "5": {
+      "winners": {
+        "gpt-6.3-astra": 6
+      },
+      "count": 6,
+      "min_gap": 0.8523026914547813
+    },
+    "6": {
+      "winners": {
+        "gpt-6.3-astra": 1
+      },
+      "count": 1,
+      "min_gap": 1.2957975942464302
+    }
+  },
+  "base_wins": 3,
+  "mean_regret": 0.08129928363119099,
+  "task_wins": 53,
+  "paired_wins": 13,
+  "included": [
+    "gpt-6.3-astra",
+    "opus-5.6-max"
+  ]
+}

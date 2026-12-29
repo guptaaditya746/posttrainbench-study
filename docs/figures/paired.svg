@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="340" viewBox="0 0 930 340">
+<title>Observed lead and two ways to resample repeated runs</title>
+<rect width="930" height="340" fill="#ffffff"/>
+<g fill="#183748" font-family="sans-serif" font-size="16">
+<text x="24" y="34" font-weight="bold" font-size="23">The same lead looks less certain when runs stay together</text>
+<text x="24" y="62">Leader minus runner-up, weighted points. The vertical line marks a tie.</text>
+<path d="M227 83 V247" stroke="#d2dbe0" stroke-width="1.5"/>
+<text x="227" y="269" text-anchor="middle">-1</text>
+<path d="M371 83 V247" stroke="#344754" stroke-width="1.5"/>
+<text x="371" y="269" text-anchor="middle">+0</text>
+<path d="M515 83 V247" stroke="#d2dbe0" stroke-width="1.5"/>
+<text x="515" y="269" text-anchor="middle">+1</text>
+<path d="M659 83 V247" stroke="#d2dbe0" stroke-width="1.5"/>
+<text x="659" y="269" text-anchor="middle">+2</text>
+<path d="M803 83 V247" stroke="#d2dbe0" stroke-width="1.5"/>
+<text x="803" y="269" text-anchor="middle">+3</text>
+<text x="24" y="134" font-weight="bold">Individual cells</text>
+<path d="M431.67450051878916 128 H683.2968680563794" stroke="#01665e" stroke-width="5"/>
+<circle cx="557.6346490164769" cy="128" r="8" fill="#01665e" stroke="white" stroke-width="2"/>
+<text x="431.67450051878916" y="113" text-anchor="middle" fill="#01665e">+0.421</text>
+<text x="683.2968680563794" y="113" text-anchor="middle" fill="#01665e">+2.169</text>
+<text x="24" y="218" font-weight="bold">Whole experiments</text>
+<path d="M349.6266297311348 212 H742.4943411358571" stroke="#883c16" stroke-width="5"/>
+<circle cx="557.6346490164769" cy="212" r="8" fill="#883c16" stroke="white" stroke-width="2"/>
+<text x="349.6266297311348" y="197" text-anchor="middle" fill="#883c16">-0.148</text>
+<text x="742.4943411358571" y="197" text-anchor="middle" fill="#883c16">+2.580</text>
+<text x="24" y="312">Dots show the observed lead. Lines span the central 95% of the resampled gaps on the same 24 cells.</text>
+</g>
+</svg>
