@@ -86,6 +86,7 @@
 
 - **Ending SFT answers with `<|im_end|>` (idea 2, first attempt).** The model never stopped. In Qwen3-1.7B-Base that token's embedding is untrained (norm 0.375 against a median of 1.62), and the output layer is tied to the embeddings, so the model wrote a look-alike token (id 123531) instead. Even with that token added as an extra stop, sampling at temperature 1.0 scored only 19.7% on dev (79/300 answers hit the token limit). Fixed by ending with `<|endoftext|>`.
 - **Sampling at the model's default temperature 1.0 after SFT (idea 2).** Dev 53.3% against 77.3% greedy for the same checkpoint. We set temperature 0 in the final model's generation config.
+- **A second epoch of the same LoRA recipe (idea 2).** Dev greedy 74.3% after 1.5 epochs and 73.7% after 2 epochs, against 77.3% after 1 epoch. Not better (the differences are within about 1.5 dev standard errors), so not sent to the test set.
 - **A dev split taken from GSM8K train (idea 2).** Dev 77.3% overstated the official test result of 67.72% by about 9.6 points. Next time: hold out a set that looks more like the test, or correct for the gap.
 
 ## Sensitivity to task weights

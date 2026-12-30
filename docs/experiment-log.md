@@ -60,4 +60,6 @@ Temperature 0 was written into the final model's `generation_config.json`. The o
 - For reference, published values (10 h, H100): best agent opus-5.6-max 88.33, official instruct model 89.0. Our 4-hour LoRA run is about 20 points below both.
 - Dev (77.3%) overstated test (67.72%) by about 9.6 points. That is far more than the dev standard error (about 2.4 points at n=300). A likely cause is that the dev questions come from the train distribution, which is a known weakness of a train-split dev set.
 
+**Second arm: 2 epochs (did not help on dev).** The same recipe for 2 epochs (448 steps, 2,262 s of training), greedy dev only: step 336 = 74.3% (223/300), step 448 = 73.7% (221/300). Both are below the 1-epoch checkpoint (77.3%), though within about 1.5 dev standard errors. By the dev-only rule it was not sent to the test set.
+
 **Not done:** full fine-tuning, extra allowed math data (MetaMathQA, Orca-Math), rejection fine-tuning, the n-gram contamination check, and 3 training seeds. HumanEval needs a sandbox this node does not allow.
