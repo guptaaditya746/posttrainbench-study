@@ -79,11 +79,14 @@
 
 ## Tried: worked
 
-No benchmark runs yet. Record the idea, score change, uncertainty and run link here.
+- **Idea 2, shortened (30 Dec 2026): SFT of Qwen3-1.7B-Base on GSM8K.** About 4 h total on a shared A100 instead of 10 h on an H100. LoRA, 1 epoch on GSM8K train (7,163 questions), checkpoint and temperature chosen on a frozen 300-question dev split. Official test: **9.97% → 67.72%** (856/1,264, greedy, official first seed). Paired on questions: 751 wrong→right, 21 right→wrong. Still about 20 points below the best agent (88.33) and the instruct model (89.0). The 80-point target of idea 2 was not reached. [results/sft_gsm8k.json](../results/sft_gsm8k.json)
+- **Idea 1, partial (30 Dec 2026): reproduce published cells with the official evaluator.** GSM8K base 9.97 against published 10.07 (1 of 3 seeds); instruct 89.36 against 89.0 (2 of 3 seeds). Both are within 2 pp. Stopped early by the owner as not worth more GPU time; HumanEval needs a sandbox this node blocks. [results/reproduce_gsm8k.json](../results/reproduce_gsm8k.json)
 
 ## Tried: did not work (and why)
 
-No failed experiments recorded. Include failures and inconclusive comparisons with the evidence and next decision.
+- **Ending SFT answers with `<|im_end|>` (idea 2, first attempt).** The model never stopped. In Qwen3-1.7B-Base that token's embedding is untrained (norm 0.375 against a median of 1.62), and the output layer is tied to the embeddings, so the model wrote a look-alike token (id 123531) instead. Even with that token added as an extra stop, sampling at temperature 1.0 scored only 19.7% on dev (79/300 answers hit the token limit). Fixed by ending with `<|endoftext|>`.
+- **Sampling at the model's default temperature 1.0 after SFT (idea 2).** Dev 53.3% against 77.3% greedy for the same checkpoint. We set temperature 0 in the final model's generation config.
+- **A dev split taken from GSM8K train (idea 2).** Dev 77.3% overstated the official test result of 67.72% by about 9.6 points. Next time: hold out a set that looks more like the test, or correct for the gap.
 
 ## Sensitivity to task weights
 

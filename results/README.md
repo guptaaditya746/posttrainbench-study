@@ -4,6 +4,8 @@
 |---|---|
 | [audit.json](audit.json) | Recomputed v1.3 averages for 18 agents, and the winner when each task is left out. |
 | [demo.json](demo.json) | Output of the tiny made-up CPU demo. CI checks it still matches. |
+| [sft_gsm8k.json](sft_gsm8k.json) | Our own shortened benchmark run: LoRA SFT of Qwen3-1.7B-Base on GSM8K train, scored with the official final-eval script (9.97% before, 67.72% after). Unofficial hardware, about 4 h. |
+| [reproduce_gsm8k.json](reproduce_gsm8k.json) | Published GSM8K cells re-measured with the official evaluator (base 1 seed, instruct 2 seeds). |
 
 None of these is an official competition score. The main [README](../README.md) explains each result and its limits.
 

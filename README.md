@@ -6,6 +6,10 @@
 
 **Question.** An AI agent gets a base model, one H100 and ten hours to improve it. How should it spend that budget?
 
+**Our own run (shortened, unofficial hardware).** About 4 hours of LoRA fine-tuning on GSM8K train raised Qwen3-1.7B-Base from **9.97% to 67.72%** on the official GSM8K test, scored with the benchmark's own evaluator. The best published agent gets 88.33 with 10 hours on an H100. Two lessons from it: the wrong end-of-answer token made the model never stop, and greedy decoding beat the default sampling by 24 points on dev. [Details](docs/findings.md) · [Numbers](results/sft_gsm8k.json)
+
+![Training curve and official scores](docs/figures/sft_gsm8k.png)
+
 **The leaderboard winner transferred to three of four held-out base models.** On SmolLM3-3B-Base, opus-5.5-max beat gpt-6.3-astra by 0.325 points. Across the full panel, gpt-6.3-astra led opus-5.6-max by 1.296 points. Resampling complete experiment groups gave a central 95% range of **-0.148 to +2.580 points**. There are only two observed rounds for the leader and three for the runner-up.
 
 [Held-out results and uncertainty](results/paired.md) · [Run audit](results/paired.json) · [Panel selection](results/selection.json) · [Reproduction](docs/paired.md)
@@ -68,6 +72,8 @@ Winner when each task is left out:
 
 - Obtain version-matched repeated scores for additional agents before reporting rank uncertainty beyond the leading pair.
 - Pin the benchmark version and base models, then test checkpoint selection on held-out tasks. A MIG slice cannot reproduce a ten-hour H100 score.
+- Our SFT run is a shortened, single-seed, LoRA-only version on a shared A100 (about 4 h, not 10 h on an H100). It is not comparable to leaderboard entries. Next: full fine-tuning, extra allowed data, rejection fine-tuning, the contamination check and 3 training seeds.
+- HumanEval and GPQA cells were not run. HumanEval needs a code sandbox that this cluster node does not allow.
 
 ## Try it
 
