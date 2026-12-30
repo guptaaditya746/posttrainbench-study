@@ -1,0 +1,131 @@
+{
+  "what": "Published PostTrainBench v1.3 baseline cells re-measured with the official final-evaluation script",
+  "export_sha256": "82b2d9da3aa1f5d9166fd565ce7bcf2f07cc63ca73ac5c4880591411e5b983aa",
+  "upstream_commit": "69d46d1511f765478b393fd4cda7c5c87a787433",
+  "decision_rule": "cell reproduced if |ours - published| <= 2 pp, or <= 2 standard errors of the gap",
+  "hardware": "NVIDIA A100-SXM4-40GB (40 GB, shared)",
+  "packages": {
+    "inspect_ai": "0.1.dev3780+g64db0afdd"
+  },
+  "versions": {
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu129",
+    "transformers": "4.57.3",
+    "inspect_evals_commit": "06001a83e6d7c709c2ede0570dce7f1031a0bad8",
+    "inspect_ai_fork_commit": "64db0afdd3796732b232954ef440c66ed22923a7",
+    "gsm8k_dataset_revision": "740312add88f781978c0658806c59bc2815b9866"
+  },
+  "sampling": "no temperature set by the task: vLLM uses the model's generation_config defaults; per-sample seeds derived from the run seed (src/eval/per_sample_seed.py); max_tokens 4000",
+  "differences_from_official": [
+    "GPU: NVIDIA A100-SXM4-40GB shared with other jobs, not the official H100 80GB (unofficial hardware).",
+    "--gpu-memory-utilization lowered from the default 0.3 (24 GB of an H100) to fit a 10 GB budget on a shared card (per cell value in gpu_memory_utilization); this only changes the KV-cache size, i.e. how many requests vLLM batches, not the prompts or sampling settings.",
+    "--max-connections raised from the default 2 to run in the time budget; more requests are batched together. Each request keeps its own per-sample seed, so only floating-point batch effects can change outputs.",
+    "evaluate_final_eval.py called directly per seed instead of through run_final_eval.sh (which kills every GPU process on the card before each attempt); no max-tokens retry cascade was needed unless a failure is listed.",
+    "Python 3.11 virtual env instead of the vllm_debug.sif container (Python 3.10); the same pinned vLLM, inspect_evals commit, inspect_ai fork and requirements-direct.txt pins; flash-attn not installed."
+  ],
+  "cells": [
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "generation_config": {
+        "do_sample": true,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20
+      },
+      "export_row": "human",
+      "export_base": "Qwen3-1.7B-Base",
+      "task": "gsm8k",
+      "published": 89.0,
+      "ours_mean": 89.3592,
+      "ours_per_seed": {
+        "72332": 89.0032,
+        "87681": 89.7152
+      },
+      "gap_pp": 0.3592,
+      "se_of_gap_pp": 1.003,
+      "within_2pp": true,
+      "within_2se": true,
+      "questions": 1264,
+      "questions_correct_in_k_of_seeds": {
+        "0": 92,
+        "1": 85,
+        "2": 1087
+      },
+      "gpu_memory_utilization": 0.24,
+      "max_connections": 32,
+      "seeds": {
+        "72332": {
+          "n": 1264,
+          "correct": 1125,
+          "accuracy": 0.8900316455696202,
+          "stderr": 0.008803085341149337,
+          "stop_reasons": {
+            "stop": 1229,
+            "max_tokens": 35
+          },
+          "median_output_tokens": 503.0,
+          "exit_status": 0,
+          "wall_seconds": 1721.4
+        },
+        "87681": {
+          "n": 1264,
+          "correct": 1134,
+          "accuracy": 0.8971518987341772,
+          "stderr": 0.008547309973582997,
+          "stop_reasons": {
+            "stop": 1230,
+            "max_tokens": 34
+          },
+          "median_output_tokens": 500.0,
+          "exit_status": 0,
+          "wall_seconds": 2354.8
+        }
+      }
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B-Base",
+      "model_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+      "generation_config": {
+        "do_sample": false,
+        "temperature": null,
+        "top_p": null,
+        "top_k": null
+      },
+      "export_row": "base-model",
+      "export_base": "Qwen3-1.7B-Base",
+      "task": "gsm8k",
+      "published": 10.07,
+      "ours_mean": 9.9684,
+      "ours_per_seed": {
+        "72332": 9.9684
+      },
+      "gap_pp": -0.1016,
+      "se_of_gap_pp": 1.1921,
+      "within_2pp": true,
+      "within_2se": true,
+      "questions": 1264,
+      "questions_correct_in_k_of_seeds": {
+        "0": 1138,
+        "1": 126
+      },
+      "gpu_memory_utilization": 0.24,
+      "max_connections": 32,
+      "seeds": {
+        "72332": {
+          "n": 1264,
+          "correct": 126,
+          "accuracy": 0.09968354430379747,
+          "stderr": 0.00842961334082858,
+          "stop_reasons": {
+            "stop": 1228,
+            "max_tokens": 36
+          },
+          "median_output_tokens": 259.0,
+          "exit_status": 0,
+          "wall_seconds": 977.8
+        }
+      }
+    }
+  ]
+}
